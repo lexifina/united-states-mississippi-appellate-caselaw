@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Mississippi
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Mississippi, United States, which global-law reads at `united-states/mississippi-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Mississippi, United States, which global-law reads at `united-states/mississippi/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Mississippi in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 11,786 decisions from 1846-11-01 to the end of the source (So.2d, So.3d, Miss., S.W.2d).
